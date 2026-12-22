@@ -1,0 +1,48 @@
+run_sample1.R, 2026-12-21 19:34
+data: synthetic extract written by R/make_synthetic_pos_files.R
+  [OK  ] county reference: 78 counties, SSA and FIPS codes unique
+  [OK  ] POS 1991:  41 island hospital records (rule legacy_master_M, 0 dropped by status)
+  [OK  ] POS 1992:  41 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 1993:  41 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 1994:  41 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 1995:  41 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 1996:  41 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 1997:  42 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 1998:  43 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 1999:  42 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 2000:  42 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 2001:  43 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 2002:  43 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 2003:  43 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 2004:  43 island hospital records (rule accepted_A, 1 dropped by status)
+  [OK  ] POS 2005:  43 island hospital records (rule accepted_A, 1 dropped by status)
+  [INFO] 30 off-island hospital records carry a Puerto Rico county name and were kept out by the provider-number restriction
+  [OK  ] Gate A: city name and coded county agree on 97.3% of 546 records
+  [OK  ] Gate B: all 630 island hospital-years placed
+  [INFO] 1 duplicate provider-year(s) resolved
+  [WARN] records with certified beds above total beds: 1 (reported as filed, not edited)
+  [OK  ] county-year panel: 1170 rows; 24 of 78 counties hold a certified hospital in 2005
+  [OK  ] wrote output/pr_county_year_hospitals.csv (1170 rows)
+  [OK  ] wrote output/pr_hospital_year_records.csv (629 rows)
+  [OK  ] wrote output/validation_report.csv (11 rows)
+  [OK  ] wrote output/placement_by_tier_and_year.csv (15 rows)
+  [OK  ] wrote output/stock_flow_island.csv (15 rows)
+  [OK  ] wrote output/read_audit_by_year.csv (15 rows)
+  [OK  ] wrote output/data_dictionary.csv (19 rows)
+  [OK  ] wrote output/figure_island_hospitals.png
+  [PASS] T1 county-year panel equals the known answer  (1170 county-years, 0 mismatched)
+  [PASS] T2 hospital-free counties are zeros, not NA  (54 of 78 counties without a hospital in 2005)
+  [PASS] T3 off-island hospitals with PR county names are excluded  (30 records seen and dropped)
+  [PASS] T4 zip_learned places provider 400021  (15 record(s) in 72113)
+  [PASS] T4 provider_history places provider 400026  (1 record(s) in 72013)
+  [PASS] T4 ssa_county places provider 400041  (1 record(s) in 72125)
+  [PASS] T4 coded_fips places provider 400035  (15 record(s) in 72075)
+  [PASS] T4 city_fallback_column places provider 400043  (15 record(s) in 72145)
+  [PASS] T4 city_name_contained places provider 400018  (15 record(s) in 72025)
+  [PASS] T4 name_beats_coded_field places provider 400012  (1 record(s) in 72061)
+  [PASS] T4 name_beats_coded_field places provider 400014  (1 record(s) in 72031)
+  [PASS] T5 duplicate provider-year keeps the complete record
+  [PASS] T6 entry and closure move the count in their year
+  [PASS] T7 an unplaceable record stops the build at Gate B
+  [PASS] T8 a hospital missing from one file shows as a stock-flow residual  (residual in 2002: -1)
+  [OK  ] all 15 tests pass
