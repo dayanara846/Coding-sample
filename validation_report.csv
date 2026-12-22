@@ -1,0 +1,12 @@
+check,result,status,detail
+years read,15,PASS,1991-2005
+record status rule,legacy_master_M; accepted_A,INFO,"accepted_A, or legacy_master_M where a vintage has no A"
+Gate A: name and coded county agree,0.973,PASS,floor 0.95
+Gate B: island hospital-years unplaced,0,PASS,tolerance 0
+off-island records carrying a PR county name,30,INFO,excluded by the provider-number restriction
+FIPS state field repaired from provider number,606,INFO,island records whose field is not 72
+duplicate provider-years resolved,1,INFO,"kept the record active at year end, then the one reporting beds"
+providers placed in more than one county,0,PASS,a hospital does not move
+records with certified beds above total beds,1,WARN,"reported as filed, not edited"
+"stock-flow residual, island",0,PASS,years where hospitals appear or disappear without a date
+county-year panel,1170,PASS,"78 counties x 15 years, unique keys, no missing counts"

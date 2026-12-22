@@ -1,0 +1,20 @@
+table,column,description
+county_year,fips,County FIPS code (72xxx)
+county_year,county_name,"County name, upper case, no accents"
+county_year,year,Calendar year of the POS file
+county_year,n_hospital_records,"Hospital records placed in the county, active or not (terminated hospitals stay on file)"
+county_year,n_hospitals,Hospitals active on 31 December: certified by then and not terminated by then
+county_year,n_entries,Hospitals whose participation date falls in the year
+county_year,n_exits,Hospitals whose termination date falls in the year
+county_year,beds_total,Total beds of active hospitals; NA if any active hospital does not report beds
+county_year,beds_certified,Medicare-certified beds of active hospitals; NA under the same rule
+county_year,has_hospital,TRUE if n_hospitals > 0
+county_year,data_source,Synthetic extract or the CMS POS files
+hospital_year,provider_number,"CMS provider number (CCN); the first two digits are the SSA state, 40 for Puerto Rico"
+hospital_year,placement_tier,"Which tier placed the record: city_name, city_name_contained, coded_fips, ssa_county, zip_learned, provider_history"
+hospital_year,fips_name,County from the city name alone (NA if the name did not resolve)
+hospital_year,fips_coded,County from the coded FIPS or SSA field alone (NA if absent)
+hospital_year,active_year_end,Active on 31 December of the file year
+hospital_year,is_entry,Participation date in the file year
+hospital_year,is_exit,Termination date in the file year
+hospital_year,record_status_rule,Record-status rule applied to the file year
