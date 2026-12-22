@@ -1,5 +1,0 @@
-Deaths, ages 0-64: Callaway and Sant'Anna 22.89 (SE 5.28) against a planted 17.88; population-weighted 24.64 (SE 4.73) against a planted 20.39.
-    Two-way fixed effects 10.03 (SE 4.92), -7.85 from the planted ATT; it weights 32 percent of treated county-years negatively.
-Deaths, ages 65 and older: Callaway and Sant'Anna 7.30 (SE 58.36) against a planted 0.00; population-weighted 36.69 (SE 54.12) against a planted 0.00.
-    Two-way fixed effects 8.47 (SE 47.15), 8.47 from the planted ATT; it weights 32 percent of treated county-years negatively.
-Design: 46 percent of the ATT's weight is on cells in 1998 and 1999, where one county is the whole comparison group.
